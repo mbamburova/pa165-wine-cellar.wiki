@@ -6,6 +6,9 @@
 * [Tomáš Gordian] (https://github.com/tomasgordian) (433669)
 * [Marek Scholtz] (https://github.com/marekscholtz) (433335)
 
+## Official assignment
+Aim of this project is to create a web application for management of wines in a wine cellar. Wine is defined by name, vintage, batch, predicate, predicate equivalent, description, note and packings with prices. Administrator manages wines and can create wine list for various events. User can view list of all wines and all created wine lists.
+
 ### Use case diagram
 ![](https://cloud.githubusercontent.com/assets/11355793/19734884/a11b3d74-9ba9-11e6-97a3-dd7c1deaa039.PNG)
 

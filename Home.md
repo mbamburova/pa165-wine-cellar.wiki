@@ -13,6 +13,6 @@ Aim of this project is to create a web application for management of wines in a 
 ![](https://cloud.githubusercontent.com/assets/11355793/19734884/a11b3d74-9ba9-11e6-97a3-dd7c1deaa039.PNG)
 
 ### Class diagram
-![](https://cloud.githubusercontent.com/assets/11355793/19724697/fc6a8748-9b81-11e6-8597-64fdca11ab82.PNG)
+![](https://cloud.githubusercontent.com/assets/11355793/20247358/6457fd58-a9ca-11e6-8c45-5414d1c20420.PNG)
 
 
